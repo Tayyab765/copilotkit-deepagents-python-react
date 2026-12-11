@@ -58,3 +58,7 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 - inspector: NEW new (+360 / -0)
 - generative-ui/a2ui/advanced: NEW new (+185 / -0)
 - sidebar: baseline saved (51 pages)
+
+## 2026-12-11 (webmcp)
+
+- webmcp: HIGH code, structure (+144 / -75)
