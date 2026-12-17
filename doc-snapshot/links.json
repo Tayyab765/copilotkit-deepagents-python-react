@@ -1,6 +1,6 @@
 {
  "root": "deepagents",
- "savedAt": "2026-12-11",
+ "savedAt": "2026-12-17",
  "pages": {
   "/deepagents/webmcp": [
    "/deepagents/frontend-tools"
@@ -276,6 +276,7 @@
    "/deepagents/frontend-tools",
    "/deepagents/generative-ui/components",
    "/deepagents/headless-threads",
+   "/deepagents/intelligence/learned-skills",
    "/deepagents/intelligence/overview",
    "/deepagents/intelligence/quickstart",
    "/deepagents/learning",

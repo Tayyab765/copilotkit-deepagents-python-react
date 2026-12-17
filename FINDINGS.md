@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/deepagents (React pages, Python agent tabs), found by following each page verbatim in this harness.
 
-Stack: `@copilotkit/react-core` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.2 as the doc pins it (1.0.5 nested under `@copilotkit/*`), Next.js 16.4.5, React 19.3.0 · `deepagents` 0.7.43, `copilotkit` 0.1.97, `langgraph-cli[inmem]`, `ag-ui-langgraph`, `langchain-openai` (versions in `backend/uv.lock`) · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/react-core` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5 as the doc pins it (since 2026-12-17), Next.js 16.4.5, React 19.3.0 · `deepagents` 0.7.43, `copilotkit` 0.1.97, `langgraph-cli[inmem]`, `ag-ui-langgraph`, `langchain-openai` (versions in `backend/uv.lock`) · Node 26.7.0, npm 11, Python 3.13 (uv) · Microsoft Windows 11 Pro · docs snapshot 2026-11-30. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers
 
@@ -101,5 +101,5 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 
 ## Build-only
 
-- **#33** Quickstart: "Version `1.0.2` matches the one `@copilotkit/runtime` uses" is stale; the runtime uses `@ag-ui/client` 1.0.5, so `HttpAgent` / `LangGraphAgent` fail `tsc` against `AbstractAgent` (`_threadId` missing) in every runtime route, and `useAgent` agents in `AgentTrigger` / the headless interrupt panel hit the same mismatch.
+- **#33 (resolved 2026-12-17)** The quickstart now pins `@ag-ui/client@1.0.5`, the version `@copilotkit/runtime` uses; the finding is closed. Was: "Version `1.0.2` matches the one `@copilotkit/runtime` uses" is stale; the runtime uses `@ag-ui/client` 1.0.5, so `HttpAgent` / `LangGraphAgent` fail `tsc` against `AbstractAgent` (`_threadId` missing) in every runtime route, and `useAgent` agents in `AgentTrigger` / the headless interrupt panel hit the same mismatch.
 - **#34** Governed Action Approval UI: `governed.tsx` fails `tsc` (the `useInterrupt` render may return `null`; a call passes 1 argument where 2-3 are expected).

@@ -2,7 +2,7 @@
 
 > Forward typed configuration from your UI into the agent's reasoning loop.
 
-> **Not available for Langchain DeepAgents yet.** The code on this page comes from the showcase's `agent-config` demo, and Langchain DeepAgents doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/agent-config), [LangGraph (Python)](/langgraph-python/agent-config), [LangGraph (TypeScript)](/langgraph-typescript/agent-config).
+> **Not available for Langchain DeepAgents yet.** The code on this page comes from the showcase's `agent-config` demo, and Langchain DeepAgents doesn't have it yet. See this page for [CopilotKit's Built-in Agent](/agent-config), [LangChain (Python)](/langgraph-python/agent-config), [LangChain (JavaScript)](/langgraph-typescript/agent-config).
 
 You have a working agent and want the user to be able to tune how it behaves: tone, expertise level, response length, language, persona. By the end of this guide, your UI will own a typed config object that the agent reads on every run and rebuilds its system prompt from.
 
