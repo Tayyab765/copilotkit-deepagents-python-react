@@ -98,6 +98,7 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 - **#31** Headless Interrupts / Governed Action Approval UI: neither page gives an agent or a page around its snippets (the useInterrupt page's agent and a `create_deep_agent` around `send_email` are `ADDED:`); the `useHeadlessInterrupt` hook section shows no code.
 - **#32** HITL Overview: the `useHumanInTheLoop` pattern ("The sample imports `TimePickerCard` from its own file") shows no code for Deep Agents; only the `useInterrupt` steps carry code.
 - **#35** Render agent state in your app: the page's provider has no `agent` and `Canvas` calls `useAgent()` with no id, so it looks for a `default` agent the quickstart never registers; the harness copy sets `agent="sample_agent"`.
+- **#36** Open, close, and feedback: `<CopilotSidebar defaultOpen={false} />` does not stay closed: the sidebar renders closed, then opens itself about 1 s after load (two probes, `@copilotkit/react-core` 1.93.0). The page's controlled `open` / `onOpenChange` keeps it closed, and the open/close buttons and thumbs feedback work.
 
 ## Build-only
 

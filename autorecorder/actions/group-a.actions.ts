@@ -5,6 +5,7 @@
 import { type PageActionHandler } from '../core/types';
 import {
   runAgentTriggerAction,
+  runChatControlsAction,
   runHeadlessThreadsAction,
   runThreadsDrawerAction,
   SCRIPTED,
@@ -14,5 +15,7 @@ export const GROUP_A_ACTIONS: Record<string, PageActionHandler> = {
   'prebuilt-components-copilot-threads-drawer': runThreadsDrawerAction,
   'headless-threads': runHeadlessThreadsAction,
   'programmatic-control': runAgentTriggerAction, // clicks the page's "Run agent" button
+  // Open, close, and feedback: open-state -> programmatic -> feedback routes, each feature clicked and checked.
+  'chat-controls': runChatControlsAction,
   multimodal: SCRIPTED.multimodal, // attach a file, then a prompt
 };
