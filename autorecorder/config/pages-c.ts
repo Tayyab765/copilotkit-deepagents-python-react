@@ -11,7 +11,7 @@ export const PAGES_C = [
     ideFile: 'backend/c/shared_state.py', startLine: 1, endLine: 25,
     extraTabs: [{ filePath: 'frontend/app/shared-state-read-write/page.tsx', startLine: 1, endLine: 43 }],
     // The take clicks "Toggle Language" (spanish) first, then asks.
-    prompt: 'Say hello and tell me one fun fact about the moon.',
+    prompt: "Hi, I'm Sara. What is my name, and which language should you answer in?",
   },
   {
     id: 'rendering-in-app', name: 'Shared State - Render agent state in your app', videoName: 'RenderAgentState',
@@ -21,7 +21,8 @@ export const PAGES_C = [
       { filePath: 'frontend/app/shared-state/rendering-in-app/page.tsx', startLine: 1, endLine: 17 },
       { filePath: 'frontend/app/shared-state/rendering-in-app/harness/page.tsx', startLine: 1, endLine: 16 },
     ],
-    prompt: 'Hi! What can you see?',
+    prompt: 'What is in my Project launch?',
+    prompts: ['What is in my Project launch?', 'Mark "Build a prototype" as done.'], // both asked, in order (runRenderingInAppAction)
   },
   {
     id: 'state-streaming', name: 'Shared State - State Streaming', videoName: 'StateStreaming',

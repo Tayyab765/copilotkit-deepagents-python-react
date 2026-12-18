@@ -18,6 +18,7 @@ export const PAGES_B2 = [
       { filePath: 'backend/b/components.py', startLine: 1, endLine: 13 },
     ],
     prompt: 'Compare the Starter, Team, and Enterprise plans in a table',
+    prompts: ['Compare the Starter, Team, and Enterprise plans in a table', 'Compare the Basic, Pro, and Premium plans in a table'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -26,6 +27,7 @@ export const PAGES_B2 = [
     ideFile: 'frontend/app/generative-ui/components-sub/surfaces/page.tsx', startLine: 1, endLine: 48,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/catalogs/catalog.tsx', startLine: 1, endLine: 43 }],
     prompt: 'Show two running shoes in the featured products area: AeroRun 79 dollars image https://picsum.photos/200, Trail 59 dollars image https://picsum.photos/201. No questions.',
+    prompts: ['Show two running shoes in the featured products area: AeroRun 79 dollars image https://picsum.photos/200, Trail 59 dollars image https://picsum.photos/201. No questions.', 'Show two hiking boots in the featured products area: SummitPro 129 dollars image https://picsum.photos/202, RidgeLite 99 dollars image https://picsum.photos/203. No questions.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -34,6 +36,7 @@ export const PAGES_B2 = [
     ideFile: 'frontend/app/generative-ui/components-sub/catalogs/catalog.tsx', startLine: 1, endLine: 43,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/catalogs/page.tsx', startLine: 1, endLine: 16 }],
     prompt: 'Show me two running shoes as product cards in a grid: AeroRun 79 dollars image https://picsum.photos/200, Trail 59 dollars image https://picsum.photos/201. No questions.',
+    prompts: ['Show me two running shoes as product cards in a grid: AeroRun 79 dollars image https://picsum.photos/200, Trail 59 dollars image https://picsum.photos/201. No questions.', 'Show me two hiking boots as product cards in a grid: SummitPro 129 dollars image https://picsum.photos/202, RidgeLite 99 dollars image https://picsum.photos/203. No questions.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -41,6 +44,7 @@ export const PAGES_B2 = [
     docPath: 'generative-ui/components/standard-catalog', route: 'generative-ui/components-sub/standard-catalog',
     ideFile: 'frontend/app/generative-ui/components-sub/standard-catalog/page.tsx', startLine: 1, endLine: 21,
     prompt: 'Show a table of three plans, Starter 19 dollars 3 seats, Growth 49 dollars 10 seats, Business 99 dollars 25 seats, and a bar chart of the prices. No questions.',
+    prompts: ['Show a table of three plans, Starter 19 dollars 3 seats, Growth 49 dollars 10 seats, Business 99 dollars 25 seats, and a bar chart of the prices. No questions.', 'Show a table of three plans, Basic 15 dollars 2 seats, Pro 45 dollars 8 seats, Premium 120 dollars 30 seats, and a bar chart of the prices. No questions.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -49,6 +53,7 @@ export const PAGES_B2 = [
     ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 1, endLine: 54,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/state-and-actions/page.tsx', startLine: 1, endLine: 46 }],
     prompt: 'Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.',
+    prompts: ['Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.', 'Show me product cards for productId boot-1 named Summit and productId boot-2 named Ridge.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -56,6 +61,7 @@ export const PAGES_B2 = [
     docPath: 'generative-ui/components/theming', route: 'generative-ui/components-sub/theming',
     ideFile: 'frontend/app/generative-ui/components-sub/theming/page.tsx', startLine: 1, endLine: 25,
     prompt: 'Show me a card with a title, a short description and a primary button.',
+    prompts: ['Show me a card with a title, a short description and a primary button.', 'Show me a card titled SummitPro boots with a short description and a Buy button.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -63,6 +69,7 @@ export const PAGES_B2 = [
     docPath: 'generative-ui/components/transports', route: 'generative-ui/components-sub/transports',
     ideFile: 'frontend/app/generative-ui/components-sub/transports/page.tsx', startLine: 1, endLine: 15,
     prompt: 'Show me a card with a seats slider and a price label.',
+    prompts: ['Show me a card with a seats slider and a price label.', 'Show me a card with a storage slider and a monthly price label.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -70,6 +77,7 @@ export const PAGES_B2 = [
     docPath: 'generative-ui/components/markdown-mode', route: 'generative-ui/components-sub/markdown-mode',
     ideFile: 'frontend/app/generative-ui/components-sub/markdown-mode/page.tsx', startLine: 1, endLine: 15,
     prompt: 'Show me a card with a seats slider and a price label.',
+    prompts: ['Show me a card with a seats slider and a price label.', 'Show me a card with a storage slider and a monthly price label.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -77,6 +85,7 @@ export const PAGES_B2 = [
     docPath: 'generative-ui/components/from-a2ui', route: 'generative-ui/components-sub/from-a2ui',
     ideFile: 'frontend/app/generative-ui/components-sub/from-a2ui/page.tsx', startLine: 1, endLine: 37,
     prompt: 'Render UI with two Airport components and an Arrow between them: SFO San Francisco, then JFK New York. No questions.',
+    prompts: ['Render UI with two Airport components and an Arrow between them: SFO San Francisco, then JFK New York. No questions.', 'Render UI with two Airport components and an Arrow between them: LAX Los Angeles, then ORD Chicago. No questions.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
