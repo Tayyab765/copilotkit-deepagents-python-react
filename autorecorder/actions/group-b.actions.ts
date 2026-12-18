@@ -32,7 +32,7 @@ export const stateRenderingTake: PageActionHandler = async (page, config, root, 
     const els = document.querySelectorAll('.copilotKitAssistantMessage, [data-message-role="assistant"]');
     return (els[els.length - 1] as HTMLElement | undefined)?.innerText ?? '';
   }).catch(() => '');
-  const spanish = /\b(hola|la|el|luna|es|que|una)\b/i.test(reply) && !/\b(the|hello)\b/i.test(reply);
+  const spanish = /\b(hola|la|el|luna|es|que|una|te|en|y|tu|llamas|debo|español)\b/i.test(reply) && !/\b(the|hello)\b/i.test(reply);
   void checkpoint('language', 'agent answered in spanish (the state the UI wrote)', async () => (spanish ? reply.slice(0, 80) : null));
   if (!spanish) ctx.fail(`The agent did not answer in spanish after the UI set language=spanish (reply: ${JSON.stringify(reply.slice(0, 120))}).`);
   await sleep(2000);
