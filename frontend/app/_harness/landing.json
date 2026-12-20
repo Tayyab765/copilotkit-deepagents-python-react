@@ -524,13 +524,13 @@
    "id": "components",
    "label": "Components and surfaces",
    "group": "Declarative",
-   "status": "⚠️",
+   "status": "✅",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/deepagents/generative-ui/components",
    "route": "/generative-ui/components",
    "prompt": "Compare the Starter, Team, and Enterprise plans in a table",
    "notes": [
-    "Issue: the step 2 runtime run fails without a threadId (\"chat() needs a threadId\")."
+    "Team doc (2026-12-20): ✅ Working (was ⚠️)."
    ],
    "findings": [
     7
@@ -782,13 +782,13 @@
    "id": "a2ui-fixed",
    "label": "Fixed Schema A2UI",
    "group": "A2UI",
-   "status": "❌",
+   "status": "✅",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/deepagents/generative-ui/a2ui/fixed-schema",
    "route": null,
    "prompt": null,
    "notes": [
-    "Issue: the flight schema, the catalog and a runnable agent are never shown."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ],
    "findings": [
     8
@@ -1066,13 +1066,17 @@
    "id": "headless-interrupts",
    "label": "Headless Interrupts",
    "group": "Human-in-the-loop",
-   "status": "✅",
+   "status": "❌",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/deepagents/human-in-the-loop/headless",
    "route": "/interrupt-headless",
    "prompt": "Book a call with sales.",
-   "notes": [],
-   "findings": [],
+   "notes": [
+    "Issue (team doc 2026-12-20): Not working; the page says \"Not available for Langchain DeepAgents yet\" (was ✅)."
+   ],
+   "findings": [
+    37
+   ],
    "files": [
     {
      "path": "frontend/app/interrupt-headless/page.tsx",

@@ -315,12 +315,12 @@
    "child": false,
    "docPath": "generative-ui/components",
    "reachable": "sidebar",
-   "status": "⚠️",
+   "status": "✅",
    "findings": [
     7
    ],
    "notes": [
-    "Issue: the step 2 runtime run fails without a threadId (\"chat() needs a threadId\")."
+    "Team doc (2026-12-20): ✅ Working (was ⚠️)."
    ],
    "links": [],
    "probed": false
@@ -473,12 +473,12 @@
    "child": true,
    "docPath": "generative-ui/a2ui/fixed-schema",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     8
    ],
    "notes": [
-    "Issue: the flight schema, the catalog and a runnable agent are never shown."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ],
    "links": [],
    "probed": false
@@ -639,9 +639,13 @@
    "child": false,
    "docPath": "human-in-the-loop/headless",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    37
+   ],
+   "notes": [
+    "Issue (team doc 2026-12-20): Not working; the page says \"Not available for Langchain DeepAgents yet\" (was ✅)."
+   ],
    "links": [],
    "probed": false
   },

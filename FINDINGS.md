@@ -74,6 +74,12 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 - **Doc:** "Most agents read the config from the context that the UI publishes with useAgentContext… Change the tone in your UI and send a message."
 - **Result:** no UI, agent or runtime code on the page.
 
+### [Headless Interrupts](https://docs.copilotkit.ai/deepagents/human-in-the-loop/headless)
+
+**#37** Not working for the Python Deep Agent (team doc, 2026-12-20; was ✅).
+- **Doc:** "Not available for Langchain DeepAgents yet."
+- **Result:** the team doc marks the Python (React) column ❌ Not Working; the JS column stays ✅. Not yet confirmed by a probe run here (`"probed": false`).
+
 ## Minor notes
 
 - **#12** Quickstart (Deep Agent tab, Python): the start step runs `npx @langchain/langgraph-cli dev --port 8123 --no-browser` for a Python agent; the Python `langgraph-cli[inmem]` install is never named. The harness runs the Python CLI's `langgraph dev`.
