@@ -22,14 +22,14 @@ export const SKIP_RECORDING: Record<string, string> = {};
 export const PAGES = definePages([
   {
     id: 'quickstart', name: 'Quickstart (Deep Agent tab)', videoName: 'Quickstart',
-    docPath: 'quickstart', route: '',
+    docPath: 'quickstart', route: 'quickstart', // HARNESS: the doc's app/page.tsx is app/quickstart/page.tsx; / is the harness landing page
     ideFile: 'backend/a/main.py', startLine: 1, endLine: 14,
     extraTabs: [
       { filePath: 'backend/a/langgraph.json', startLine: 1, endLine: 11 },
       { filePath: 'frontend/app/api/copilotkit/[[...slug]]/route.ts', startLine: 1, endLine: 43 },
       { filePath: 'frontend/app/providers.tsx', startLine: 1, endLine: 12 },
       { filePath: 'frontend/app/layout.tsx', startLine: 1, endLine: 18 },
-      { filePath: 'frontend/app/page.tsx', startLine: 1, endLine: 27 },
+      { filePath: 'frontend/app/quickstart/page.tsx', startLine: 1, endLine: 27 },
     ],
     prompt: 'What is the weather in Paris?',
   },
