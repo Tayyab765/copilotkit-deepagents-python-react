@@ -3,8 +3,8 @@
  * Graphs: backend/b (LangGraph API server on 8243): genui_components (components.py), a2ui_dynamic
  * (a2ui_dynamic.py). Agent names: frontend/harness/agents-b2.ts (components pages) and the A2UI runtime
  * (frontend/app/api/copilotkit-declarative-gen-ui, agent "default").
- * Not registered: Fixed Schema A2UI (the page never gives flight_schema.json or a runnable agent: no demo)
- * and the Advanced page's action-handler part (it needs the fixed-schema flight card's Book button).
+ * Fixed Schema A2UI has its own graph (a2ui_fixed/main.py) and runtime (api/copilotkit-a2ui-fixed).
+ * Not registered: the Advanced page's action-handler part.
  */
 const LONG = { replyStartMs: 180000, replyStreamMs: 180000 };
 
@@ -52,8 +52,8 @@ export const PAGES_B2 = [
     docPath: 'generative-ui/components/state-and-actions', route: 'generative-ui/components-sub/state-and-actions',
     ideFile: 'frontend/app/generative-ui/components-sub/state-and-actions/catalog.tsx', startLine: 1, endLine: 54,
     extraTabs: [{ filePath: 'frontend/app/generative-ui/components-sub/state-and-actions/page.tsx', startLine: 1, endLine: 46 }],
-    prompt: 'Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.',
-    prompts: ['Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.', 'Show me product cards for productId boot-1 named Summit and productId boot-2 named Ridge.'], // [1]: asked only when the first renders nothing
+    prompt: 'Show me a product card for the Trail Runner shoe, product id trail-runner.',
+    prompts: ['Show me a product card for the Trail Runner shoe, product id trail-runner.', 'Show me a product card for the Trail Runner shoe, product id trail-runner.'], // [1]: asked only when the first renders nothing
     timeouts: LONG,
   },
   {
@@ -108,6 +108,20 @@ export const PAGES_B2 = [
       { filePath: 'frontend/app/api/copilotkit-declarative-gen-ui/[[...slug]]/route.ts', startLine: 1, endLine: 31 },
     ],
     prompt: 'Show me my sales dashboard for this quarter.',
+    timeouts: LONG,
+  },
+  {
+    id: 'a2ui-fixed', name: 'Generative UI - A2UI Fixed Schema', videoName: 'A2UIFixedSchema',
+    docPath: 'generative-ui/a2ui/fixed-schema', route: 'a2ui-fixed-schema',
+    ideFile: 'backend/b/a2ui_fixed/src/a2ui_fixed_schema.py', startLine: 1, endLine: 40,
+    extraTabs: [
+      { filePath: 'backend/b/a2ui_fixed/src/a2ui/schemas/flight_schema.json', startLine: 1, endLine: 31 },
+      { filePath: 'backend/b/a2ui_fixed/main.py', startLine: 1, endLine: 10 },
+      { filePath: 'frontend/app/a2ui-fixed-schema/a2ui/catalog.tsx', startLine: 1, endLine: 29 },
+      { filePath: 'frontend/app/a2ui-fixed-schema/page.tsx', startLine: 1, endLine: 16 },
+      { filePath: 'frontend/app/api/copilotkit-a2ui-fixed/[[...slug]]/route.ts', startLine: 1, endLine: 28 },
+    ],
+    prompt: 'Find me a flight from SFO to JFK on United for $289', // the page's own prompt ("Ask about a flight")
     timeouts: LONG,
   },
   {

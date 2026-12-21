@@ -661,6 +661,15 @@ const a2uiDynamicTake: PageActionHandler = async (page, config, _root, ctx) => {
 };
 export const runA2uiDynamicAction: PageActionHandler = a2uiDynamicTake;
 
+/** Fixed Schema A2UI: as above, and the card must show the prompt's values (an unresolved binding renders an empty card). */
+export const runA2uiFixedAction: PageActionHandler = async (page, config, root, ctx) => {
+  await a2uiDynamicTake(page, config, root, ctx);
+  const text = (await page.locator(SURFACE_SEL).first().innerText().catch(() => '')) || '';
+  const missing = ['SFO', 'JFK', 'United', '289'].filter((v) => !text.includes(v));
+  void checkpoint('values', 'flight card shows SFO, JFK, United and 289', async () => (missing.length ? null : text.replace(/\s+/g, ' ').trim()));
+  if (missing.length) ctx.fail(`Flight card is missing: ${missing.join(', ')}`);
+};
+
 /**
  * Open Generative UI (✅): the visualiser streams in for a minute or more ("Building ..." /
  * "Rendering bars ..." over a spinner). A take must not stop on the first streamed

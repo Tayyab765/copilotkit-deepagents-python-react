@@ -52,9 +52,11 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 
 ### [Fixed Schema A2UI](https://docs.copilotkit.ai/deepagents/generative-ui/a2ui/fixed-schema)
 
-**#8** The schema, the catalog and a runnable agent are never shown.
-- **Doc:** "Save the schema as JSON … Save it next to your agent:" gives only the path `apps/agent/src/a2ui/schemas/flight_schema.json`; "Register the tool with your Deep Agent" shows `agent = create_deep_agent(tools=[search_flights, ...], ...)`; the "Declare the component definitions" / "Implement the React renderers" / "Wire the catalog" steps show no code, while `app/page.tsx` imports `{ catalog } from "./a2ui/catalog"`.
-- **Result:** a reader has to write the flight schema, the catalog and the agent (model, prompt) by guesswork. The page's agent files are kept in `backend/b/a2ui_fixed/` for reference but not served: a verbatim `load_schema` on the missing file stops the whole LangGraph server at import.
+**#8** The schema file, the catalog and a runnable agent are never shown, and the page's own pieces don't work together.
+- **Doc:** "Save the schema as JSON … or write it by hand" gives only the path `flight_schema.json`; the definitions / renderers / catalog steps show no code, while `app/page.tsx` imports `{ catalog } from "./a2ui/catalog"`; `agent = create_deep_agent(tools=[search_flights, ...], ...)` names no model.
+- **Error (catalog id):** with `a2ui={{ catalog }}` and `createCatalog(..., { includeBasicCatalog: true })` as the page describes, the card fails with "A2UI render error: Catalog not found: https://a2ui.org/specification/v0_9/basic_catalog.json". The page's `a2ui.create_surface(SURFACE_ID)` asks for the basic catalog, and passing a custom catalog replaces it. The page never mentions a catalog id.
+- **Error (zod):** `npm install @copilotkit/a2ui-renderer zod` installs zod 4. The page's `DynamicStringSchema` then fails with `Invalid element at key "text": expected a Zod schema`, and a hand-written `{ path }` union renders the card with no airports, airline or price.
+- **Confirmed by harness (2026-12-21, since removed; the route shows the error):** with a hand-written schema, model and catalog (`ADDED:`), `catalogId: basicCatalog.id` and `zod/v3`, the card showed SFO → JFK, United Airlines and $289 (`@copilotkit/a2ui-renderer` 1.93.1). The page's `a2ui_fixed_schema.py`, provider and runtime snippets are unchanged apart from the runtime path.
 
 ### [Agent Read-Only Context](https://docs.copilotkit.ai/deepagents/shared-state/agent-readonly)
 

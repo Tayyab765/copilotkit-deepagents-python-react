@@ -1,8 +1,7 @@
 # Doc: https://docs.copilotkit.ai/deepagents/generative-ui/a2ui/fixed-schema ("Return render operations from
 # the tool", apps/agent/src/a2ui_fixed_schema.py), verbatim.
-# CHANGED: kept for reference only and NOT registered in backend/b/langgraph.json: the page never gives
-#   a2ui/schemas/flight_schema.json (step "Save the schema as JSON" names the file but shows no content), so
-#   a2ui.load_schema fails at import and would take the whole group server down (FINDINGS.md, Fixed Schema A2UI).
+# ADDED: a2ui/schemas/flight_schema.json (the page says "write it by hand" and shows no file; FINDINGS.md #8):
+#   the page's own card tree and Book button, in a List over this tool's `flights`, so its paths are relative.
 from copilotkit import a2ui
 from langchain.tools import tool
 from pathlib import Path

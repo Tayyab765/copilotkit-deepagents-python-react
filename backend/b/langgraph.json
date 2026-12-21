@@ -1,7 +1,7 @@
 {
   "python_version": "3.12",
   "dockerfile_lines": [],
-  "dependencies": ["."],
+  "dependencies": [".", "./a2ui_fixed"],
   "package_manager": "uv",
   "graphs": {
     "gen_ui_tool_based": "./gen_ui_tool_based.py:agent",
@@ -9,6 +9,7 @@
     "state_rendering": "./state_rendering.py:agent",
     "genui_components": "./components.py:agent",
     "a2ui_dynamic": "./a2ui_dynamic.py:graph",
+    "a2ui_fixed": "./a2ui_fixed/main.py:agent",
     "json_render": "./json_render.py:agent",
     "hashbrown": "./hashbrown.py:agent"
   },

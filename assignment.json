@@ -473,15 +473,16 @@
    "child": true,
    "docPath": "generative-ui/a2ui/fixed-schema",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     8
    ],
    "notes": [
-    "Team doc (2026-12-20): ✅ Working (was ❌)."
+    "Team doc (2026-12-20): ✅ Working (was ❌).",
+    "Issue: the flight card fails with \"Catalog not found\"; the schema, catalog and agent code are never shown. Owner decision 2026-12-21 (team doc says Working)."
    ],
    "links": [],
-   "probed": false
+   "probed": true
   },
   {
    "id": "json-render",
